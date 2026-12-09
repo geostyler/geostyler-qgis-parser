@@ -21,3 +21,7 @@
 .env.production.local
 
 npm-debug.log*
+
+# IntelliJ files
+*.iml
+.idea/
