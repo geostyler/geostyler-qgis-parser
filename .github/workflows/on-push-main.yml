@@ -1,4 +1,4 @@
-name: Test Push to Master
+name: Test Push to main branch
 
 on:
   push:

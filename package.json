@@ -36,17 +36,18 @@
     "timers": "^0.1.1"
   },
   "scripts": {
+    "build": "npm run build-browser && npm run build-dist",
     "build-browser": "vite build",
     "build-dist": "tsc",
-    "build": "npm run build-browser && npm run build-dist",
-    "prepare": "npm run build",
-    "lint:test:build": "npm run lint && npm run test && npm run build",
+    "check": "tsc --noEmit --project tsconfig.json",
+    "lint": "eslint -c .eslintrc.cjs --ext .ts .",
     "lint:test": "npm run lint && npm run test",
-    "lint": "eslint -c .eslintrc.cjs --ext .ts . && tsc --noEmit",
+    "lint:test:build": "npm run lint && npm run test && npm run build",
+    "prepare": "npm run build",
     "prepublishOnly": "npm run lint:test:build",
+    "test": "NODE_OPTIONS=--import=extensionless/register vitest run --coverage",
     "test-debug": "NODE_OPTIONS=--import=extensionless/register vitest --inspect-brk --no-file-parallelism",
-    "test-watch": "NODE_OPTIONS=--import=extensionless/register vitest",
-    "test": "NODE_OPTIONS=--import=extensionless/register vitest run --coverage"
+    "test-watch": "NODE_OPTIONS=--import=extensionless/register vitest"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
