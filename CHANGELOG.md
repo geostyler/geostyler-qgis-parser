@@ -1,3 +1,21 @@
+## [4.2.0](https://github.com/geostyler/geostyler-qgis-parser/compare/v4.1.0...v4.2.0) (2026-12-10)
+
+### Features
+
+* assign textSymbolizer.opacity for preserving text-opacity ([4ed13ca](https://github.com/geostyler/geostyler-qgis-parser/commit/4ed13cae75c18877fd193c27298efbd9efc6a076))
+* assign unit-properties of symbolizers (such as widthUnit) while reading qml ([855a2f9](https://github.com/geostyler/geostyler-qgis-parser/commit/855a2f9554581f7ab64afe85c5397d994d385abb))
+* getRulesFromQmlObject should deliver labelling-rules too ([ae6ab07](https://github.com/geostyler/geostyler-qgis-parser/commit/ae6ab07a35cd8b8f2ea9caeaa307924234e69ca7))
+* support some label-placement-settings while reading qml ([80afc14](https://github.com/geostyler/geostyler-qgis-parser/commit/80afc14888579b7b91250f8ff50bcc0e8e56dc68))
+
+### Bug Fixes
+
+* add conventional-commits-filter as dev dependency ([645a5d5](https://github.com/geostyler/geostyler-qgis-parser/commit/645a5d5909aa6b195800bef92f1ee81ee33eb576))
+* for compatibility reasons, set markSymbolizer.opacity=0 if both fill and stroke are transparent ([53d48e8](https://github.com/geostyler/geostyler-qgis-parser/commit/53d48e89969430eadc357d8838225bb9977e6c64))
+* handle fillOpacity and opacity for PointSymbolizer read from mark-layer correctly ([c36ba71](https://github.com/geostyler/geostyler-qgis-parser/commit/c36ba711b91447a0c5b9fe71710c294cf15bbec5))
+* remove uneeded npm token ([f38d204](https://github.com/geostyler/geostyler-qgis-parser/commit/f38d204d2e3018ebc81c94c8b089144d0f44212b))
+* test command ([3b0ae60](https://github.com/geostyler/geostyler-qgis-parser/commit/3b0ae609f9e4631a0d19ca2c9ed20a3797ba847e))
+* typo in workflow ([d743c7b](https://github.com/geostyler/geostyler-qgis-parser/commit/d743c7bffb693d3af979f9c9d852ca88e7fb0643))
+
 ## [4.1.0](https://github.com/geostyler/geostyler-qgis-parser/compare/v4.0.2...v4.1.0) (2025-11-05)
 
 ### Features
