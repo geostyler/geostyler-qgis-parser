@@ -51,8 +51,8 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@semantic-release/changelog": "^6.0.3",
-    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/git": "^11.0.0",
     "@terrestris/eslint-config-typescript": "^3.1.0",
     "@types/color": "^4.2.1",
     "@types/jest": "^30.0.0",
@@ -65,7 +65,7 @@
     "eslint": "^8.28.0",
     "extensionless": "^2.0.6",
     "jest": "^30.5.2",
-    "semantic-release": "^25.0.9",
+    "semantic-release": "^26.0.0",
     "typescript": "^6.0.3",
     "vite": "^8.4.2",
     "vitest": "^5.1.2"
