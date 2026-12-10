@@ -1,4 +1,4 @@
-name: Release
+name: GeoStyler QGIS parser release
 
 on:
   workflow_dispatch:
@@ -6,33 +6,24 @@ on:
     branches:
       - next
 
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+  id-token: write
+
 jobs:
   release:
-    name: Release
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout sources 🔰
-        uses: actions/checkout@v7
+    uses: geostyler/workflows/.github/workflows/release.yml@v1.0.2
+    secrets:
+      github-token: ${{ secrets.GITHUB_TOKEN }}
+      npm-token: ${{ secrets.NPM_TOKEN }}
 
-      - name: Setup Node.js 20 👷🏻
-        uses: actions/setup-node@v7
-        with:
-          node-version: 20
-
-      - name: Prepare git config
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-      - name: Install dependencies ⏬
-        run: npm ci
-
-      - name: Build artifacts 🏗️
-        run: npm run build
-
-      - name: Release 🚀
-        uses: cycjimmy/semantic-release-action@v6
-        id: semantic
-        env:
-          GITHUB_TOKEN: ${{ secrets.GH_RELEASE_TOKEN }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+  notify-discord:
+    needs: release
+    if: needs.release.outputs.tag_name != ''
+    uses: geostyler/workflows/.github/workflows/notify-discord.yml@v1.0.2
+    with:
+      message: ${{ github.event.repository.name }} [${{ needs.release.outputs.tag_name }}](${{ github.event.repository.html_url }}/releases/tag/${{ needs.release.outputs.tag_name }}) has been released. 🚀
+    secrets:
+      discord-webhook: ${{ secrets.DISCORD_WEBHOOK }}
