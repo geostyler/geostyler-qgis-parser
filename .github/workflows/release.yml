@@ -17,7 +17,6 @@ jobs:
     uses: geostyler/workflows/.github/workflows/release.yml@v1.0.2
     secrets:
       github-token: ${{ secrets.GITHUB_TOKEN }}
-      npm-token: ${{ secrets.NPM_TOKEN }}
 
   notify-discord:
     needs: release
