@@ -61,6 +61,7 @@
     "@typescript-eslint/parser": "^5.44.0",
     "@vitest/coverage-v8": "^5.0.2",
     "conventional-changelog-conventionalcommits": "^10.4.1",
+    "conventional-commits-filter": "^6.0.1",
     "eslint": "^8.28.0",
     "extensionless": "^2.0.6",
     "jest": "^30.5.2",
