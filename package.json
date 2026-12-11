@@ -63,7 +63,7 @@
     "@vitest/coverage-v8": "^5.0.2",
     "conventional-changelog-conventionalcommits": "^9.3.1",
     "conventional-commits-filter": "^6.0.1",
-    "eslint": "^8.28.0",
+    "eslint": "^10.0.0",
     "extensionless": "^2.0.6",
     "jest": "^30.5.2",
     "semantic-release": "^25.0.9",
